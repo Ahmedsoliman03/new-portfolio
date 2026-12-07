@@ -63,14 +63,14 @@ const About = () => {
             </p>
 
             <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap items-center gap-4">
-              <Button
+              {/* <Button
                 size="lg"
                 className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow transition-all duration-300"
                 onClick={() => setIsHireOpen(true)}
               >
                 <Briefcase className="h-4 w-4" />
                 {t("about.hireMe")}
-              </Button>
+              </Button> */}
 
               <Button
                 size="lg"
@@ -108,7 +108,7 @@ const About = () => {
         </div>
       </div>
 
-      <HireMeDialog open={isHireOpen} onOpenChange={setIsHireOpen} />
+      {/* <HireMeDialog open={isHireOpen} onOpenChange={setIsHireOpen} /> */}
     </section>
   );
 };
