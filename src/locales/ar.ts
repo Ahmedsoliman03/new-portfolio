@@ -10,7 +10,7 @@ const ar = {
   hero: {
     title: "أحمد محمد أحمد علي",
     subtitle: "مطور واجهات أمامية (Frontend Developer)",
-    description: "مهندس واجهات أمامية بخبرة تزيد عن 3 سنوات في بناء وامتلاك منصات Next.js / TypeScript عالية الكفاءة للاتصال في الوقت الفعلي (WebRTC/LiveKit)، تخدم أكثر من 1,000 مستخدم و800+ جلسة متزامنة. خبير في هندسة المصادقة (Keycloak SSO)، وأنظمة الدفع والاشتراكات، وتحسين الأداء مع تولي المسؤولية الكاملة من تسليم التصميم حتى الإنتاج.",
+    description: "أكثر من 3 سنوات في بناء منصات Next.js و TypeScript ولوحات التحكم وأنظمة الاتصال في الوقت الفعلي.",
     contactMe: "تواصل معي",
     linkedin: "لينكد إن",
     location: "مصر",
@@ -18,7 +18,45 @@ const ar = {
   },
   about: {
     title: "من أنا",
-    paragraph: "مهندس واجهات أمامية بخبرة تزيد عن 3 سنوات في بناء وتطوير منصات Next.js و TypeScript عالية الكفاءة للاتصال في الوقت الفعلي (WebRTC/LiveKit)، تخدم أكثر من 1,000 مستخدم و800+ جلسة متزامنة. خبير في هندسة المصادقة (Keycloak SSO)، وسير عمل الاشتراكات والدفع الإلكتروني (Stripe، Paymob، المحافظ الإلكترونية)، وتحسين الأداء، مع الإشراف الكامل بدءاً من استلام التصميمات وحتى الإطلاق الفعلي للإنتاج. حاصل على بكالوريوس في علوم الحاسب من أكاديمية أخبار اليوم (2021 – 07/2025).",
+    paragraph: "مهندس واجهات أمامية بخبرة تزيد عن 3 سنوات في بناء وامتلاك منصات إنتاجية باستخدام React و Next.js و TypeScript لأنظمة الاتصال في الوقت الفعلي (WebRTC و LiveKit و Socket.IO)، تخدم أكثر من 1,000 مستخدم و800+ جلسة متزامنة. حاصل على درجة البكالوريوس في علوم الحاسب من أكاديمية أخبار اليوم (2025). خبير في هندسة المصادقة (Keycloak SSO و RBAC)، وأنظمة الدفع والاشتراكات (Stripe و Paymob والمحافظ الإلكترونية)، وإدارة الحالة الحديثة (Redux Toolkit و Zustand و React Query)، وتكامل البيانات والواجهات (REST و GraphQL و Supabase و Strapi CMS)، مع تحسين الأداء وتولي المسؤولية الكاملة من استلام التصميمات حتى الإطلاق الفعلي للإنتاج.",
+    downloadCv: "تحميل السيرة الذاتية (CV)",
+    hireMe: "وظفني (Hire Me)",
+    hireDialog: {
+      title: "لنعمل معاً",
+      description: "املأ التفاصيل التالية وسيتم إرسال طلبك مباشرة إلى بريدي الإلكتروني.",
+      nameLabel: "الاسم",
+      namePlaceholder: "اكتب اسمك الكامل",
+      emailLabel: "البريد الإلكتروني",
+      emailPlaceholder: "you@example.com",
+      engagementLabel: "نظام العمل",
+      engagementPlaceholder: "اختر نظام العمل",
+      engagementOptions: {
+        fullTime: "دوام كامل (Full-time)",
+        partTime: "دوام جزئي (Part-time)",
+        freelance: "عمل حر (Freelance)",
+        contract: "عقد / مشروع محدد"
+      },
+      workTypeLabel: "نوع الشغل المطلوب",
+      workTypePlaceholder: "اختر نوع الشغل",
+      workTypeOptions: {
+        frontend: "تطوير واجهات أمامية (React / Next.js)",
+        realtime: "أنظمة اتصال فوري (WebRTC / LiveKit)",
+        dashboard: "لوحات تحكم (Dashboards & Admin Panels)",
+        authPayments: "ربط المصادقة وبوابات الدفع (Keycloak / Stripe / Paymob)",
+        fullstack: "تطبيق ويب متكامل / SaaS",
+        other: "أخرى"
+      },
+      messageLabel: "الرسالة",
+      messagePlaceholder: "اكتب تفاصيل المشروع، الوظيفة، أو المتطلبات...",
+      submit: "إرسال الطلب",
+      sending: "جاري الإرسال...",
+      cancel: "إلغاء",
+      validationError: "يرجى ملء جميع الحقول المطلوبة قبل الإرسال.",
+      invalidEmail: "يرجى إدخال بريد إلكتروني صحيح.",
+      successMessage: "تم إرسال رسالتك بنجاح! سأتواصل معك في أقرب وقت.",
+      errorMessage: "تعذر إرسال الرسالة حالياً. يرجى المحاولة مرة أخرى.",
+      configError: "خدمة إرسال الإيميل غير مفعلة بعد (مطلوب إضافة VITE_WEB3FORMS_ACCESS_KEY)."
+    },
     features: {
       cleanCode: {
         title: "هندسة الواجهات الأمامية",
@@ -43,34 +81,22 @@ const ar = {
     workTitle: "الخبرة المهنية",
     educationTitle: "التعليم",
     certificationsTitle: "الشهادات المهنية",
-    tawteen: {
+    vconnct: {
       title: "مطور واجهات أمامية (Frontend Developer)",
-      company: "توطين تك (Tawteen Tech)",
+      company: "Vconnct",
       location: "الجيزة، مصر",
       period: "01/2024 – الحالي",
       bullets: [
-        "هندسة تطبيقات ويب قابلة للتوسع ولوحات تحكم عالية الأداء لخدمة أكثر من 1,000 مستخدم مع ضمان التوافق التام عبر مختلف الأجهزة. العمل باستخدام Supabase و REST APIs و GraphQL و Strapi CMS لبناء تطبيقات ديناميكية قائمة على البيانات مع إدارة فعالة للمحتوى والبيانات.",
-        "بناء الميزات الأساسية للواجهة الأمامية لمنصة خدمة العملاء، بما يشمل صندوق الوارد الموحد للوكلاء، نظام التذاكر، إحالات مكتب المساعدة، لوحات مؤشرات الأداء SLA و CSAT، ومساعد الرد المدعوم بالذكاء الاصطناعي. دمج ودجة المحادثة المباشرة لدعم العملاء في المتاجر الإلكترونية والمواقع لتمكين الشركات من إدارة تفاعلات العملاء مركزياً.",
-        "تشخيص وحل مشكلات بيئة الإنتاج عبر جلسات الاتصال الفوري وتدفقات الدفع/الاشتراكات (مثل انقطاع اتصال LiveKit وفشل تحديث الرموز المميزة Token Refresh) باستخدام PostHog وسجلات النظام لتتبع الأسباب الجذرية وإطلاق الإصلاحات بأقل أثر على المستخدمين.",
+        "هندسة تطبيقات ويب قابلة للتوسع ولوحات تحكم عالية الأداء باستخدام Next.js و TypeScript لخدمة أكثر من 1,000 مستخدم مع ضمان التوافق التام عبر مختلف الأجهزة. العمل باستخدام Supabase و REST APIs و GraphQL و Strapi CMS لبناء تطبيقات ديناميكية قائمة على البيانات مع إدارة فعالة للمحتوى والبيانات.",
+        "التعاون الوثيق مع فرق المنتج والتصميم والـ Backend لتحديد نطاق الميزات، ومراجعة عقود واجهات برمجة التطبيقات (API Contracts)، وتقسيم المتطلبات إلى مراحل قابلة للتسليم، مما قلل إعادة العمل وحافظ على مواعيد الإطلاق.",
         "تصميم طبقة المصادقة باستخدام تسجيل الدخول الموحد Keycloak SSO (تحديث الرموز المميزة، حراس المسارات، وعرض الواجهات بناءً على الأدوار RBAC)، مما قلل من مشكلات تسجيل الدخول ودعم المستخدمين.",
+        "تشخيص وحل مشكلات بيئة الإنتاج عبر جلسات الاتصال الفوري وتدفقات الدفع/الاشتراكات (مثل انقطاع اتصال LiveKit وفشل تحديث الرموز المميزة) باستخدام PostHog وسجلات النظام لتتبع الأسباب الجذرية وإطلاق الإصلاحات بأقل أثر على المستخدمين.",
         "دمج بوابات الدفع بما في ذلك Stripe و Paymob ومدفوعات المحافظ الإلكترونية، مع تطوير دورات عمل الاشتراكات مثل التجديد، الترقية، خفض الباقة، وإدارة الخطط والخدمات الإضافية."
-      ]
-    },
-    iab: {
-      title: "مطور شامل (Full Stack)",
-      company: "إنترناشونال أفييشن بيزنس (IAB) - عمل حر",
-      subheading: "منظومة الأمتعة الذكية IAB – منصة داخلية لتتبع الأمتعة",
-      location: "الجيزة، مصر",
-      period: "08/2026 – 10/2026",
-      bullets: [
-        "إعادة بناء منصة حديثة وشاملة لتتبع الأمتعة باستخدام React و TanStack Start (التوليد على الخادم SSR، التوجيه القائم على الملفات، دوال الخادم) و Supabase (Postgres، Auth، Realtime، Storage) لإدارة الأمتعة المفقودة والمتأخرة عبر محطات المطارات المصرية.",
-        "تنفيذ نظام الصلاحيات المعتمد على الأدوار (مسؤول / وكيل محطة / مشاهد) باستخدام Supabase Auth وتأمين سجلات الأمتعة عبر Supabase RLS، لفرض عزل البيانات على مستوى كل محطة.",
-        "تطوير تحديثات حالة الأمتعة في الوقت الفعلي، ومحرك بحث بواسطة رقم البطاقة (Tag) / رمز الحجز (PNR) / رقم الرحلة (Flight)، مع سجلات تدقيق العمليات (Audit Logs)."
       ]
     },
     nauta: {
       title: "مطور واجهات أمامية (Frontend Developer)",
-      company: "ناوتا Nauta L.L.C (دوام جزئي)",
+      company: "Nauta L.L.C (دوام جزئي)",
       location: "ألمانيا",
       period: "02/2023 – 01/2024",
       bullets: [
@@ -116,13 +142,11 @@ const ar = {
       dashboard: "لوحة تحكم / اتصالات موحدة",
       realTime: "اتصال في الوقت الفعلي",
       portal: "بوابة المطورين",
-      support: "دعم العملاء والذكاء الاصطناعي",
-      aviation: "نظام شامل (Full Stack)"
+      support: "دعم العملاء بالذكاء الاصطناعي"
     },
     items: {
       qriibDashboard: {
         title: "لوحة تحكم قريب (Qriib Dashboard)",
-        tech: ["Next.js", "TypeScript", "Tailwind CSS", "Redux Toolkit"],
         bullets: [
           "تطوير وصيانة لوحة تحكم تفاعلية لتتبع حالات الاجتماعات وجدولتها وإدارة الاتصالات الموحدة على نطاق واسع.",
           "دمج تسجيل الدخول الموحد الآمن (SSO) لإدارة الرموز المميزة للجلسات والمسارات المحمية وعرض الواجهة حسب الأدوار.",
@@ -133,7 +157,6 @@ const ar = {
       },
       rtc: {
         title: "منصة اتصالات في الوقت الفعلي",
-        tech: ["Next.js", "TypeScript", "Socket.IO", "LiveKit", "Redux Toolkit"],
         bullets: [
           "بناء منصة اتصالات في الوقت الفعلي مدمجة في لوحة معلومات قريب باستخدام Next.js و Socket.IO و LiveKit، مع إدارة دورة حياة اتصال الصوت والفيديو بالكامل.",
           "تطوير ميزات تفاعلية تشمل اللوحة البيضاء (Whiteboard)، استطلاعات الرأي (Polls)، والبث المباشر باستخدام Redux Toolkit لإدارة الحالة.",
@@ -142,7 +165,6 @@ const ar = {
       },
       devkit: {
         title: "بوابة المطورين قريب (Qriib Devkit)",
-        tech: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand"],
         bullets: [
           "تطوير وصيانة الواجهة الأمامية لبوابة Qriib Devkit، وهي بوابة للمطورين لمنصة اتصالات سحابية توفر واجهات برمجة تطبيقات (APIs) وحزم برمجية (SDKs) للفيديو والصوت والبث المباشر.",
           "بناء سير عمل إدارة واجهات التطبيقات (API Management) لتمكين المطورين من إنشاء مفاتيح API وإدارتها وتأمينها.",
@@ -151,22 +173,11 @@ const ar = {
         ]
       },
       daam: {
-        title: "منصة دعم العملاء دعم (Daam Platform)",
-        tech: ["Vue.js", "Vuex", "Pinia", "Tailwind CSS", "Ruby"],
+        title: "منصة دعم العملاء بالذكاء الاصطناعي (Daam)",
         bullets: [
-          "تطوير وتوسيع منصة Chatwoot مفتوحة المصدر لتصبح منتجاً تجارياً لدعم العملاء. تصميم وبناء وحدة فوترة مخصصة تشمل اختيار الباقات، الترقيات، التجديدات، ومعالجة حالات الدفع عبر Stripe و Paymob.",
-          "تنفيذ مزامنة الاشتراكات المدفوعة بالأحداث (Webhooks) مع معالجة غير مكررة للأحداث (Idempotent)، للحفاظ على اتساق حالة الفوترة ومعالجة محاولات إعادة الدفع والفشل بموثوقية.",
-          "دمج مساعد معتمد على نماذج اللغة الكبيرة (LLM) يقوم بتصنيف وتوجيه المحادثات الواردة وحل الطلبات الروتينية تلقائياً، مع تصعيد الحالات المعقدة إلى الوكلاء البشريين."
-        ]
-      },
-      iab: {
-        title: "منظومة الأمتعة الذكية IAB",
-        subheading: "منصة داخلية لتتبع الأمتعة",
-        tech: ["React", "TanStack Start", "Supabase", "Postgres", "Storage"],
-        bullets: [
-          "إعادة بناء منصة حديثة لتتبع الأمتعة باستخدام React و TanStack Start (SSR، التوجيه القائم على الملفات، دوال الخادم) و Supabase (Postgres، Auth، Realtime، Storage) لإدارة الأمتعة المفقودة والمتأخرة عبر المطارات المصرية.",
-          "تنفيذ صلاحيات الوصول القائمة على الأدوار (مسؤول / وكيل محطة / مشاهد) وتأمين السجلات باستخدام Supabase RLS لعزل بيانات كل محطة مطار.",
-          "تطوير تحديثات حالة الأمتعة في الوقت الفعلي، والبحث حسب رقم البطاقة / رمز الحجز / رقم الرحلة، وسجلات التدقيق."
+          "تطوير وتوسيع منصة Chatwoot مفتوحة المصدر لتصبح منتجاً لدعم العملاء، وتصميم وبناء وحدة فوترة مخصصة تشمل اختيار الباقات، الترقيات، التجديدات، ومعالجة حالات الدفع عبر Stripe و Paymob.",
+          "تنفيذ مزامنة الاشتراكات المدفوعة بالأحداث (Webhooks) مع معالجة غير مكررة للأحداث (Idempotent)، للحفاظ على اتساق حالة الفوترة ومعالجة محاولات إعادة الدفع والفشل.",
+          "دمج مساعد معتمد على نماذج اللغة الكبيرة (LLM) يقوم بتصنيف المحادثات الواردة وحل الطلبات الروتينية تلقائياً، مع تصعيد الحالات المعقدة أو منخفضة الثقة إلى الوكلاء البشريين."
         ]
       }
     }
@@ -176,28 +187,30 @@ const ar = {
     categories: {
       core: "التقنيات الأساسية (Core)",
       state: "إدارة الحالة (State Management)",
-      realtime: "الاتصال الفوري (Real-time)",
-      authPayments: "المصادقة والمدفوعات (Auth & Payments)",
-      performance: "تحسين الأداء (Performance Optimization)",
       ui: "التنسيق وتصميم الواجهات (Styling & UI)",
       forms: "النماذج والتحقق (Forms & Validation)",
-      apisBackend: "الأدوات والواجهات الخلفية (Tooling & Backend)",
+      realtime: "الاتصال الفوري (Real-time)",
+      authPayments: "المصادقة والمدفوعات (Auth & Payments)",
+      analytics: "التحليلات والمراقبة (Analytics & Monitoring)",
+      performance: "تحسين الأداء (Performance Optimization)",
+      apisBackend: "الواجهات الخلفية والبيانات (APIs & Backend)",
       testing: "الجودة والاختبار (Quality & Testing)",
-      devTools: "أدوات التطوير والتحليلات (Dev Tools & Analytics)",
+      devTools: "أدوات التطوير (Dev Tools)",
       languages: "اللغات (Languages)"
     },
     items: {
       core: ["React.js", "Next.js", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3"],
       state: ["Redux Toolkit", "Zustand", "Context API", "React Query"],
-      realtime: ["WebRTC", "LiveKit", "Socket.IO", "Optimistic UI"],
-      authPayments: ["Keycloak (SSO)", "Token Refresh", "RBAC", "Protected Routes", "Stripe", "Paymob", "Wallet Payments", "Subscription Billing"],
-      performance: ["Lazy Loading", "Code Splitting", "Web Workers", "Image Optimization"],
       ui: ["Tailwind CSS", "Material UI", "Shadcn UI", "Radix UI"],
       forms: ["Formik", "Yup"],
-      apisBackend: ["REST APIs", "GraphQL", "Supabase", "Strapi CMS", "Node.js", "Express"],
+      realtime: ["WebRTC", "LiveKit", "Socket.IO", "Optimistic UI"],
+      authPayments: ["Keycloak (SSO)", "Token Refresh", "RBAC", "Protected Routes", "Stripe", "Paymob", "Wallet Payments", "Subscription Billing"],
+      analytics: ["PostHog"],
+      performance: ["Lazy Loading", "Code Splitting", "Web Workers", "Image Optimization"],
+      apisBackend: ["REST", "GraphQL", "Supabase", "Strapi CMS", "Node.js", "Express"],
       testing: ["Jest", "React Testing Library"],
       devTools: ["Git", "GitHub", "GitLab", "PostHog"],
-      languages: ["العربية – لغة أم", "الإنجليزية – احترافية"]
+      languages: ["العربية", "الإنجليزية"]
     }
   },
   contact: {

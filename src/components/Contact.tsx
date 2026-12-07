@@ -39,13 +39,13 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="pt-20 pb-16 px-4 relative" ref={ref}>
+    <section id="contact" className="pt-10 pb-12 md:pt-12 md:pb-14 px-4 relative" ref={ref}>
       <div className="md:container mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-8 md:mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-primary bg-clip-text text-transparent">
             {t("contact.title")}
@@ -56,7 +56,7 @@ const Contact = () => {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           {contactInfo.map((item, index) => (
             <motion.div
               key={item.label}

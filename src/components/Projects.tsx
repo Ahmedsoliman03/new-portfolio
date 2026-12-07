@@ -35,26 +35,19 @@ const Projects = () => {
     {
       title: t("projects.items.daam.title"),
       bullets: (t("projects.items.daam.bullets", { returnObjects: true }) as string[]) || [],
-      tech: ["Vue.js", "Vuex", "Pinia", "Tailwind CSS", "Ruby"],
+      tech: ["Chatwoot", "Stripe", "Paymob", "Webhooks", "LLM"],
       category: t("projects.categories.support")
-    },
-    {
-      title: t("projects.items.iab.title"),
-      subheading: t("projects.items.iab.subheading"),
-      bullets: (t("projects.items.iab.bullets", { returnObjects: true }) as string[]) || [],
-      tech: ["React", "TanStack Start", "Supabase", "Postgres"],
-      category: t("projects.categories.aviation")
     }
   ];
 
   return (
-    <section id="projects" className="py-20 px-4 relative" ref={ref}>
+    <section id="projects" className="py-10 md:py-12 px-4 relative" ref={ref}>
       <div className="md:container mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-8 md:mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-primary bg-clip-text text-transparent">
             {t("projects.title")}
@@ -69,9 +62,8 @@ const Projects = () => {
               initial={{ opacity: 0, y: 50 }}
               animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
               transition={{ duration: 0.5, delay: 0.1 * index }}
-              className={index === projects.length - 1 && projects.length % 2 !== 0 ? "md:col-span-2 md:max-w-3xl md:mx-auto w-full" : ""}
             >
-              <Card className="p-6 md:p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 group hover:shadow-glow h-full flex flex-col justify-between">
+              <Card className="p-5 sm:p-6 md:p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 group hover:shadow-glow h-full flex flex-col justify-between">
                 <div>
                   <div className="flex items-start justify-between mb-4 gap-2">
                     <div className="p-2 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
@@ -86,13 +78,7 @@ const Projects = () => {
                     {project.title}
                   </h3>
 
-                  {project.subheading && (
-                    <p className="text-xs font-semibold text-accent mb-3">
-                      {project.subheading}
-                    </p>
-                  )}
-
-                  <div className="flex flex-wrap gap-2 mb-4 mt-2">
+                  <div className="flex flex-wrap gap-2 mb-4 mt-3">
                     {project.tech.map((tech) => (
                       <Badge
                         key={tech}

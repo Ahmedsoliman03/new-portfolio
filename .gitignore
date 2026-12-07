@@ -16,7 +16,7 @@ dist
 dist-ssr
 *.local
 Ahmed_Mohamed_Resume.pdf
-
+.env
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

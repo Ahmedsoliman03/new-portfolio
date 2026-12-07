@@ -15,24 +15,8 @@ const Skills = () => {
       skills: (t("skills.items.core", { returnObjects: true }) as string[]) || []
     },
     {
-      title: t("skills.categories.realtime"),
-      skills: (t("skills.items.realtime", { returnObjects: true }) as string[]) || []
-    },
-    {
-      title: t("skills.categories.authPayments"),
-      skills: (t("skills.items.authPayments", { returnObjects: true }) as string[]) || []
-    },
-    {
       title: t("skills.categories.state"),
       skills: (t("skills.items.state", { returnObjects: true }) as string[]) || []
-    },
-    {
-      title: t("skills.categories.performance"),
-      skills: (t("skills.items.performance", { returnObjects: true }) as string[]) || []
-    },
-    {
-      title: t("skills.categories.apisBackend"),
-      skills: (t("skills.items.apisBackend", { returnObjects: true }) as string[]) || []
     },
     {
       title: t("skills.categories.ui"),
@@ -41,6 +25,26 @@ const Skills = () => {
     {
       title: t("skills.categories.forms"),
       skills: (t("skills.items.forms", { returnObjects: true }) as string[]) || []
+    },
+    {
+      title: t("skills.categories.realtime"),
+      skills: (t("skills.items.realtime", { returnObjects: true }) as string[]) || []
+    },
+    {
+      title: t("skills.categories.authPayments"),
+      skills: (t("skills.items.authPayments", { returnObjects: true }) as string[]) || []
+    },
+    {
+      title: t("skills.categories.analytics"),
+      skills: (t("skills.items.analytics", { returnObjects: true }) as string[]) || []
+    },
+    {
+      title: t("skills.categories.performance"),
+      skills: (t("skills.items.performance", { returnObjects: true }) as string[]) || []
+    },
+    {
+      title: t("skills.categories.apisBackend"),
+      skills: (t("skills.items.apisBackend", { returnObjects: true }) as string[]) || []
     },
     {
       title: t("skills.categories.testing"),
@@ -57,13 +61,13 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 px-4 relative" ref={ref}>
+    <section id="skills" className="py-10 md:py-12 px-4 relative" ref={ref}>
       <div className="md:container mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-8 md:mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             {t("skills.title")}

@@ -1,14 +1,17 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Code2, Radio, ShieldCheck, Zap } from "lucide-react";
+import { Briefcase, Code2, Download, Radio, ShieldCheck, Zap } from "lucide-react";
 import { Card } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import HireMeDialog from "@/components/HireMeDialog";
 
 const About = () => {
   const { t } = useTranslation();
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const [isHireOpen, setIsHireOpen] = useState(false);
 
   const features = [
     {
@@ -34,13 +37,13 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 px-4 relative" ref={ref}>
+    <section id="about" className="py-10 md:py-12 px-4 relative" ref={ref}>
       <div className="md:container mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-8 md:mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             {t("about.title")}
@@ -52,12 +55,38 @@ const About = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="mb-16"
+          className="mb-8 md:mb-10"
         >
-          <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50 shadow-card">
+          <Card className="p-5 sm:p-8 bg-card/50 backdrop-blur-sm border-border/50 shadow-card">
             <p className="text-lg text-muted-foreground leading-relaxed">
               {t("about.paragraph")}
             </p>
+
+            <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap items-center gap-4">
+              <Button
+                size="lg"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-glow transition-all duration-300"
+                onClick={() => setIsHireOpen(true)}
+              >
+                <Briefcase className="h-4 w-4" />
+                {t("about.hireMe")}
+              </Button>
+
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-primary/40 hover:border-primary transition-all duration-300"
+                asChild
+              >
+                <a
+                  href="/Ahmed_Mohamed_Resume.pdf"
+                  download="Ahmed_Mohamed_Resume.pdf"
+                >
+                  <Download className="h-4 w-4" />
+                  {t("about.downloadCv")}
+                </a>
+              </Button>
+            </div>
           </Card>
         </motion.div>
 
@@ -78,6 +107,8 @@ const About = () => {
           ))}
         </div>
       </div>
+
+      <HireMeDialog open={isHireOpen} onOpenChange={setIsHireOpen} />
     </section>
   );
 };

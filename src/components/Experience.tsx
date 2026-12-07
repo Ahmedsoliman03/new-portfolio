@@ -14,20 +14,11 @@ const Experience = () => {
   const experiences = [
     {
       type: "work",
-      title: t("experience.tawteen.title"),
-      company: t("experience.tawteen.company"),
-      location: t("experience.tawteen.location"),
-      period: t("experience.tawteen.period"),
-      description: (t("experience.tawteen.bullets", { returnObjects: true }) as string[]) || []
-    },
-    {
-      type: "work",
-      title: t("experience.iab.title"),
-      company: t("experience.iab.company"),
-      subheading: t("experience.iab.subheading"),
-      location: t("experience.iab.location"),
-      period: t("experience.iab.period"),
-      description: (t("experience.iab.bullets", { returnObjects: true }) as string[]) || []
+      title: t("experience.vconnct.title"),
+      company: t("experience.vconnct.company"),
+      location: t("experience.vconnct.location"),
+      period: t("experience.vconnct.period"),
+      description: (t("experience.vconnct.bullets", { returnObjects: true }) as string[]) || []
     },
     {
       type: "work",
@@ -70,13 +61,13 @@ const Experience = () => {
   ];
 
   return (
-    <section id="experience" className="py-20 px-4 relative" ref={ref}>
+    <section id="experience" className="py-10 md:py-12 px-4 relative" ref={ref}>
       <div className="md:container mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 50 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          className="text-center mb-8 md:mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-primary bg-clip-text text-transparent">
             {t("experience.title")}
@@ -84,7 +75,7 @@ const Experience = () => {
           <div className="h-1 w-20 bg-primary mx-auto rounded-full" />
         </motion.div>
 
-        <div className="space-y-8">
+        <div className="space-y-6">
           {/* Work Experience */}
           {experiences.map((exp, index) => (
             <motion.div
@@ -93,39 +84,34 @@ const Experience = () => {
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -50 }}
               transition={{ duration: 0.6, delay: 0.15 * index }}
             >
-              <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 shadow-card hover:shadow-glow">
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-primary/10 rounded-lg shrink-0">
-                    <Briefcase className="h-6 w-6 text-primary" />
-                  </div>
-                  <div className="flex-1">
-                    <div className="flex flex-wrap items-center justify-between gap-4 mb-2">
-                      <div>
-                        <h3 className="text-2xl font-bold mb-1">{exp.title}</h3>
-                        <p className="text-lg text-accent font-medium">{exp.company}</p>
-                        {exp.subheading && (
-                          <p className="text-sm font-semibold text-primary/90 mt-1">
-                            {exp.subheading}
-                          </p>
-                        )}
-                      </div>
-                      <Badge variant="outline" className="border-primary/50 text-primary">
-                        <Calendar className="h-3 w-3 mr-1" />
-                        {exp.period}
-                      </Badge>
+              <Card className="p-5 sm:p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 shadow-card hover:shadow-glow">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+                  <div className="flex items-center gap-3.5">
+                    <div className="p-3 bg-primary/10 rounded-lg shrink-0">
+                      <Briefcase className="h-6 w-6 text-primary" />
                     </div>
-                    <p className="text-sm text-muted-foreground mb-4">{exp.location}</p>
-                    <ul className="space-y-2">
-                      {Array.isArray(exp.description) &&
-                        exp.description.map((item, i) => (
-                          <li key={i} className="flex items-start gap-2 text-muted-foreground text-sm md:text-base leading-relaxed">
-                            <span className="text-primary mt-1.5 shrink-0">▹</span>
-                            <span>{item}</span>
-                          </li>
-                        ))}
-                    </ul>
+                    <div>
+                      <h3 className="text-xl sm:text-2xl font-bold leading-snug">{exp.title}</h3>
+                      <p className="text-base sm:text-lg text-accent font-medium">{exp.company}</p>
+                    </div>
                   </div>
+                  <Badge variant="outline" className="border-primary/50 text-primary w-fit shrink-0">
+                    <Calendar className="h-3 w-3 mr-1" />
+                    {exp.period}
+                  </Badge>
                 </div>
+
+                <p className="text-sm text-muted-foreground mb-4">{exp.location}</p>
+
+                <ul className="space-y-2.5 w-full">
+                  {Array.isArray(exp.description) &&
+                    exp.description.map((item, i) => (
+                      <li key={i} className="flex items-start gap-2.5 text-foreground/85 text-sm sm:text-base leading-relaxed">
+                        <span className="text-primary mt-1 shrink-0">▹</span>
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                </ul>
               </Card>
             </motion.div>
           ))}
@@ -136,25 +122,23 @@ const Experience = () => {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 50 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-accent/50 transition-all duration-300 shadow-card hover:shadow-glow">
-              <div className="flex items-start gap-4">
-                <div className="p-3 bg-accent/10 rounded-lg shrink-0">
-                  <GraduationCap className="h-6 w-6 text-accent" />
-                </div>
-                <div className="flex-1">
-                  <div className="flex flex-wrap items-center justify-between gap-4 mb-4">
-                    <div>
-                      <h3 className="text-2xl font-bold mb-1">{education.degree}</h3>
-                      <p className="text-lg text-accent">{education.institution}</p>
-                    </div>
-                    <Badge variant="outline" className="border-accent/50 text-accent">
-                      <Calendar className="h-3 w-3 mr-1" />
-                      {education.period}
-                    </Badge>
+            <Card className="p-5 sm:p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-accent/50 transition-all duration-300 shadow-card hover:shadow-glow">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
+                <div className="flex items-center gap-3.5">
+                  <div className="p-3 bg-accent/10 rounded-lg shrink-0">
+                    <GraduationCap className="h-6 w-6 text-accent" />
                   </div>
-                  <p className="text-sm text-muted-foreground">{education.location}</p>
+                  <div>
+                    <h3 className="text-xl sm:text-2xl font-bold leading-snug">{education.degree}</h3>
+                    <p className="text-base sm:text-lg text-accent">{education.institution}</p>
+                  </div>
                 </div>
+                <Badge variant="outline" className="border-accent/50 text-accent w-fit shrink-0">
+                  <Calendar className="h-3 w-3 mr-1" />
+                  {education.period}
+                </Badge>
               </div>
+              <p className="text-sm text-muted-foreground">{education.location}</p>
             </Card>
           </motion.div>
 
@@ -164,26 +148,25 @@ const Experience = () => {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
             transition={{ duration: 0.6, delay: 0.6 }}
           >
-            <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 shadow-card hover:shadow-glow">
-              <div className="flex items-start gap-4">
+            <Card className="p-5 sm:p-8 bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 shadow-card hover:shadow-glow">
+              <div className="flex items-center gap-3.5 mb-6">
                 <div className="p-3 bg-primary/10 rounded-lg shrink-0">
                   <Award className="h-6 w-6 text-primary" />
                 </div>
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold mb-6">{t("experience.certificationsTitle")}</h3>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {certifications.map((cert, index) => (
-                      <div
-                        key={index}
-                        className="p-4 rounded-lg bg-secondary/30 border border-border/40 hover:border-primary/40 transition-colors"
-                      >
-                        <p className="font-semibold text-lg mb-1">{cert.title}</p>
-                        <p className="text-xs font-medium text-accent mb-2">{cert.subtitle}</p>
-                        <p className="text-sm text-muted-foreground leading-relaxed">{cert.description}</p>
-                      </div>
-                    ))}
+                <h3 className="text-xl sm:text-2xl font-bold">{t("experience.certificationsTitle")}</h3>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 w-full">
+                {certifications.map((cert, index) => (
+                  <div
+                    key={index}
+                    className="w-full p-4 sm:p-5 rounded-lg bg-secondary/30 border border-border/40 hover:border-primary/40 transition-colors"
+                  >
+                    <p className="font-semibold text-base sm:text-lg mb-1">{cert.title}</p>
+                    <p className="text-xs font-medium text-accent mb-2">{cert.subtitle}</p>
+                    <p className="text-sm text-foreground/80 leading-relaxed">{cert.description}</p>
                   </div>
-                </div>
+                ))}
               </div>
             </Card>
           </motion.div>

@@ -117,7 +117,7 @@ const Header = () => {
             size="sm"
             className="rounded-full bg-card/30 border-border/50 hover:border-primary/50 transition-all duration-300 flex items-center gap-2 group hover:shadow-glow"
           >
-            <Globe className="h-4 w-4 text-primary group-hover:rotate-12 transition-transform duration-300" />
+            <Globe className="h-4 w-4 text-primary group-hover:text-accent-foreground group-hover:rotate-12 transition-all duration-300" />
             <span className="text-xs font-semibold">
               {i18n.language === "en" ? "العربية" : "English"}
             </span>
