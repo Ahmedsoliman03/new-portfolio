@@ -14,11 +14,20 @@ const Experience = () => {
   const experiences = [
     {
       type: "work",
-      title: t("experience.vconnct.title"),
-      company: t("experience.vconnct.company"),
-      location: t("experience.vconnct.location"),
-      period: t("experience.vconnct.period"),
-      description: (t("experience.vconnct.bullets", { returnObjects: true }) as string[]) || []
+      title: t("experience.tawteen.title"),
+      company: t("experience.tawteen.company"),
+      location: t("experience.tawteen.location"),
+      period: t("experience.tawteen.period"),
+      description: (t("experience.tawteen.bullets", { returnObjects: true }) as string[]) || []
+    },
+    {
+      type: "work",
+      title: t("experience.iab.title"),
+      company: t("experience.iab.company"),
+      subheading: t("experience.iab.subheading"),
+      location: t("experience.iab.location"),
+      period: t("experience.iab.period"),
+      description: (t("experience.iab.bullets", { returnObjects: true }) as string[]) || []
     },
     {
       type: "work",
@@ -93,6 +102,11 @@ const Experience = () => {
                     <div>
                       <h3 className="text-xl sm:text-2xl font-bold leading-snug">{exp.title}</h3>
                       <p className="text-base sm:text-lg text-accent font-medium">{exp.company}</p>
+                      {exp.subheading && (
+                        <p className="text-sm font-semibold text-primary/90 mt-1">
+                          {exp.subheading}
+                        </p>
+                      )}
                     </div>
                   </div>
                   <Badge variant="outline" className="border-primary/50 text-primary w-fit shrink-0">

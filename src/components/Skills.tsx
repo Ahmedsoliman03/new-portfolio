@@ -27,16 +27,16 @@ const Skills = () => {
       skills: (t("skills.items.forms", { returnObjects: true }) as string[]) || []
     },
     {
+      title: t("skills.categories.architecture"),
+      skills: (t("skills.items.architecture", { returnObjects: true }) as string[]) || []
+    },
+    {
       title: t("skills.categories.realtime"),
       skills: (t("skills.items.realtime", { returnObjects: true }) as string[]) || []
     },
     {
       title: t("skills.categories.authPayments"),
       skills: (t("skills.items.authPayments", { returnObjects: true }) as string[]) || []
-    },
-    {
-      title: t("skills.categories.analytics"),
-      skills: (t("skills.items.analytics", { returnObjects: true }) as string[]) || []
     },
     {
       title: t("skills.categories.performance"),

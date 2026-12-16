@@ -20,23 +20,25 @@ const Projects = () => {
       category: t("projects.categories.dashboard")
     },
     {
+      title: t("projects.items.gymspot.title"),
+      subheading: t("projects.items.gymspot.subheading"),
+      bullets: (t("projects.items.gymspot.bullets", { returnObjects: true }) as string[]) || [],
+      tech: ["Next.js", "TypeScript", "Tailwind CSS", "TanStack Query", "WebSockets", "next-intl"],
+      category: t("projects.categories.marketplace"),
+      link: "https://gymspot.fit/"
+    },
+    {
       title: t("projects.items.rtc.title"),
       bullets: (t("projects.items.rtc.bullets", { returnObjects: true }) as string[]) || [],
       tech: ["Next.js", "TypeScript", "Socket.IO", "LiveKit", "Redux Toolkit"],
       category: t("projects.categories.realTime")
     },
     {
-      title: t("projects.items.devkit.title"),
-      bullets: (t("projects.items.devkit.bullets", { returnObjects: true }) as string[]) || [],
-      tech: ["Next.js", "TypeScript", "Tailwind CSS", "Zustand"],
-      category: t("projects.categories.portal"),
-      link: "https://vcloud.vconnct.me"
-    },
-    {
       title: t("projects.items.daam.title"),
       bullets: (t("projects.items.daam.bullets", { returnObjects: true }) as string[]) || [],
-      tech: ["Chatwoot", "Stripe", "Paymob", "Webhooks", "LLM"],
-      category: t("projects.categories.support")
+      tech: ["Frappe / ERPNext", "Chatwoot", "CRM", "LLM", "AI Usage Metering"],
+      category: t("projects.categories.support"),
+      link: "https://qriib.com/ar/products/business/daam"
     }
   ];
 
@@ -77,6 +79,12 @@ const Projects = () => {
                   <h3 className="text-2xl font-bold mb-1 group-hover:text-primary transition-colors">
                     {project.title}
                   </h3>
+
+                  {project.subheading && (
+                    <p className="text-xs font-semibold text-accent mb-2">
+                      {project.subheading}
+                    </p>
+                  )}
 
                   <div className="flex flex-wrap gap-2 mb-4 mt-3">
                     {project.tech.map((tech) => (
